@@ -76,7 +76,7 @@
     "terser-webpack-plugin": "^5.3.14",
     "usehooks-ts": "^3.0.2",
     "uuid": "^9.0.1",
-    "vite": "^5.2.14",
+    "vite": "^8.0.8",
     "vite-plugin-pwa": "^0.20.5",
     "vite-tsconfig-paths": "^4.3.2",
     "vitest": "^1.6.1",
